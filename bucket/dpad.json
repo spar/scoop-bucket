@@ -1,16 +1,16 @@
 {
-  "version": "0.22.0",
+  "version": "0.23.0",
   "description": "Stop juggling docker ps, stats and logs. One screen to rule them all",
   "homepage": "https://github.com/spar/dpad",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/spar/dpad/releases/download/v0.22.0/dpad-windows-amd64.zip",
-      "hash": "0619e81d90226885ad6e864a69bbce340c7b6552a507cc86f4e671c6d8352e57"
+      "url": "https://github.com/spar/dpad/releases/download/v0.23.0/dpad-windows-amd64.zip",
+      "hash": "8cd759536ba64d8faec7cd9c53e7b943606f8734039b77c162f6e90df87dba70"
     },
     "arm64": {
-      "url": "https://github.com/spar/dpad/releases/download/v0.22.0/dpad-windows-arm64.zip",
-      "hash": "7314dba0be83db3f6241e7480ec4d90cf40241c458c76c72447215bcb8744344"
+      "url": "https://github.com/spar/dpad/releases/download/v0.23.0/dpad-windows-arm64.zip",
+      "hash": "98698b4ecad3c65fe8f46312eab9c67c43514f343c92cdf19c181d43210821f9"
     }
   },
   "bin": [
