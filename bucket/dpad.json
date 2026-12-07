@@ -1,16 +1,16 @@
 {
-  "version": "0.31.0",
+  "version": "0.32.0",
   "description": "Stop juggling docker ps, stats and logs. A terminal UI for Docker and Podman",
   "homepage": "https://github.com/spar/dpad",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/spar/dpad/releases/download/v0.31.0/dpad-windows-amd64.zip",
-      "hash": "69d5444f696f5fc0864e13686f984fd1615cca30d41993272fe25d34ed4cd972"
+      "url": "https://github.com/spar/dpad/releases/download/v0.32.0/dpad-windows-amd64.zip",
+      "hash": "b9473a81b880d8fac8846379870d489e69f2879cb497c56dffd83c5edabe69eb"
     },
     "arm64": {
-      "url": "https://github.com/spar/dpad/releases/download/v0.31.0/dpad-windows-arm64.zip",
-      "hash": "8c88f5f17463dc04bac32d88bca69a7e763c073ccfd1df4bb8931307e4fbc5e5"
+      "url": "https://github.com/spar/dpad/releases/download/v0.32.0/dpad-windows-arm64.zip",
+      "hash": "3367e948554f3007dbe8cfc9a5eedcb9837e18a6182b51a978c3b116041dceb4"
     }
   },
   "bin": [
